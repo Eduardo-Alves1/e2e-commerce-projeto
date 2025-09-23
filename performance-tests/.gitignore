@@ -1,0 +1,37 @@
+# Resultados dos testes
+results/*.json
+results/*.csv
+results/*.xml
+results/*.html
+
+# Logs
+*.log
+logs/
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Configurações locais
+.env
+.env.local
+
+# Node modules (se usar npm para gerenciar dependências)
+node_modules/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Relatórios de coverage (se aplicável)
+coverage/
+
+# Arquivos de backup
+*.bak
+*.backup
